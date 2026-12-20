@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/model.py
+!/demo.py
+!/requirements.txt
