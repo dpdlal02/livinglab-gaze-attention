@@ -4,3 +4,5 @@
 !/model.py
 !/demo.py
 !/requirements.txt
+!/early_fusion.py
+!/run_example.py
